@@ -10,4 +10,4 @@
 for HA use the following [Files](https://github.com/softwarecrash/Victron2MQTT/files/12427479/configuration.zip)
 
 
-thanks to [@Jarnsen](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant) for the work!
+thanks to [@Jarnsen](https://github.com/Jarnsen) for the work!
