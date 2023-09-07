@@ -50,7 +50,6 @@ The integration of Victron2MQTT in HomeAssistant has changed fundamentally. Soft
 **2. The device itself**
 
 ![266224285-d5ca3e19-9c20-4f4a-9e06-e3e446a3db5d](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/02de9cc9-b883-41c7-baca-ba9accf5783b)
-![Screenshot 2023-09-07 083039](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/fb6d1b2d-b08f-4e08-a3c6-0fb530753c70)
 
 
 **3. In the dashboard**
