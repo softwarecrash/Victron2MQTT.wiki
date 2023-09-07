@@ -43,16 +43,16 @@ The integration of Victron2MQTT in HomeAssistant has changed fundamentally. Soft
 
 **1. As a device in MQTT list**
 
-![Screenshot 2023-09-07 082904](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/d5ca3e19-9c20-4f4a-9e06-e3e446a3db5d)
+![266224285-d5ca3e19-9c20-4f4a-9e06-e3e446a3db5d](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/e2a2d9c7-4594-4c4a-92b9-686bb8a71e40)
 
 
 **2. The device itself**
 
-![266224285-d5ca3e19-9c20-4f4a-9e06-e3e446a3db5d](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/02de9cc9-b883-41c7-baca-ba9accf5783b)
+![266224632-fb6d1b2d-b08f-4e08-a3c6-0fb530753c70](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/6b069f87-bc97-4e7d-89f3-c8ed3e3635c0)
 
 **3. In the dashboard**
 
-![266224632-fb6d1b2d-b08f-4e08-a3c6-0fb530753c70](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/5b85841f-ee01-4764-8bd3-54569cab0841)
+![266225904-088c8a81-bc1c-4a4a-b103-45d3534bd173](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/d6a3a116-be2b-494a-9ef6-e13e3d4c7770)
 
 
 
