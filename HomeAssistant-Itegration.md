@@ -8,7 +8,7 @@ The integration of Victron2MQTT in HomeAssistant has changed fundamentally. Soft
 
 https://youtu.be/44vWgvT_wQc
 
-
+<iframe width="1718" height="966" src="https://www.youtube.com/embed/44vWgvT_wQc" title="Home Assistant: MQTT Broker, Explorer, Mosquitto" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 
 **2. Victon2MQTT must be installed and configured.**
