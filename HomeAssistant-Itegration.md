@@ -6,9 +6,6 @@ The integration of Victron2MQTT in HomeAssistant has changed fundamentally. Soft
 **1. MQTT broker installed in HomeAssistant**
 
 
-https://youtu.be/44vWgvT_wQc
-
-
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=44vWgvT_wQc" target="_blank">
  <img src="http://img.youtube.com/vi/44vWgvT_wQc/0.jpg" alt="Watch the video" />
 </a>
