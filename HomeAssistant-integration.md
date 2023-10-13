@@ -54,6 +54,6 @@ The integration of Victron2MQTT in HomeAssistant has changed fundamentally. Soft
 
 ![266225904-088c8a81-bc1c-4a4a-b103-45d3534bd173](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/d6a3a116-be2b-494a-9ef6-e13e3d4c7770)
 
-
+If there no data in the dashboard, reboot system!!!
 
 thanks to [@Jarnsen](https://github.com/Jarnsen) for the work!
