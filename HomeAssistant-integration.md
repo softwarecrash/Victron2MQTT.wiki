@@ -1,23 +1,21 @@
 The integration of Victron2MQTT in HomeAssistant has changed fundamentally. SoftWareCrash and Jarnsen did a Discover together. This means that no entries are required in the configuration.yaml to create the sensors.
 
-* # Requirements:
+# Requirements:
 
 
 **1. MQTT broker installed in HomeAssistant**
 
+https://youtu.be/44vWgvT_wQc
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=44vWgvT_wQc" target="_blank">
- <img src="http://img.youtube.com/vi/44vWgvT_wQc/0.jpg" alt="Watch the video" />
-</a>
 
-**2. Victon2MQTT must be installed and configured.**
+**2. Victon2MQTT must be installed and MQTT configured.**
 
-![266216353-1f66c7d1-dbbb-4d02-9ed4-1f4c0320ef77](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/bfee38eb-e6fa-4f82-8792-a364eb297d77)
-
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/a20f7c4e-f3c0-4eeb-bad2-d8fbbb7dca31)
 
 **3. There must be data in the WebUI.**
 
-![266217883-043721fe-8582-4b6f-b0bd-2c1b6269d62c](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/57140d4f-7335-43f7-aa01-9807ff0eaf7e)
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/b34180dc-605f-4dc1-b107-424a5b1bc7e4)
+
 
 
 
@@ -27,14 +25,26 @@ The integration of Victron2MQTT in HomeAssistant has changed fundamentally. Soft
 
 **1. Check whether data is available in the WebUI!!**
 
-![266217883-043721fe-8582-4b6f-b0bd-2c1b6269d62c](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/20957afe-83a2-4ba7-beb2-849877900d6e)
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/b34180dc-605f-4dc1-b107-424a5b1bc7e4)
 
 
 
-**2. Go to the address bar of the browser in WebUI and enter http://WebUI-IP/set?ha**
+**2. Go to Settings**
 
-![266219878-238b1aef-4cef-4647-826c-79eb339895a5](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/a7926938-02c1-4182-90da-5bd23994d82d)
-![266224949-8726577e-548b-4b60-a992-06eece8a26c2](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/d43956ec-81e2-46fe-8b46-9db250def9f7)
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/1a44df59-47a2-4405-95d1-6e60d65fc1ff)
+
+
+**3. Go to Configure and click HA Discovery on**
+
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/a36ac157-e226-4cdd-b34c-b91bf7b742ea)
+
+
+**4. Click Save settings, the ESP will do a reboot**
+
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/892fb7ec-e652-49da-a933-d5eb38a1fe5a)
+
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/b90a2862-f519-4f4d-b275-defad03a21f7)
+
 
 
 
@@ -43,17 +53,22 @@ The integration of Victron2MQTT in HomeAssistant has changed fundamentally. Soft
 
 **1. As a device in MQTT list**
 
-![266224285-d5ca3e19-9c20-4f4a-9e06-e3e446a3db5d](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/e2a2d9c7-4594-4c4a-92b9-686bb8a71e40)
+![Screenshot 2023-09-07 082904](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/d5ca3e19-9c20-4f4a-9e06-e3e446a3db5d)
+
 
 
 **2. The device itself**
 
-![266224632-fb6d1b2d-b08f-4e08-a3c6-0fb530753c70](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/6b069f87-bc97-4e7d-89f3-c8ed3e3635c0)
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/6ca7203b-5e23-49bd-87ab-6d318f8185eb)
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/b2b53730-de63-42a5-9978-ee6d405f9c99)
+
+
 
 **3. In the dashboard**
 
-![266225904-088c8a81-bc1c-4a4a-b103-45d3534bd173](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/d6a3a116-be2b-494a-9ef6-e13e3d4c7770)
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/1390ebcb-c7fc-4e1a-b3e2-eed5ead22c6e)
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/0cb1f041-ab9a-4a68-8e51-2d92d38edcbe)
 
-If there no data in the dashboard, reboot system!!!
+# If there no data in the dashboard, reboot Home Assistant!!!
 
-thanks to [@Jarnsen](https://github.com/Jarnsen) for the work!
+thanks to @Jarnsen for the work!!!
