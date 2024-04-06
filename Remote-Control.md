@@ -12,4 +12,5 @@ over MQTT:
 
 
 get the remote Control state with
+
 `<topic>/Remote_Control_State`
