@@ -1,3 +1,5 @@
+The Victron devices can be remote controlled over the victron RX Port, the remote function can be set in the Victron App.
+
 Over WebUI just switch the state with the switch
 
 over webhook:
