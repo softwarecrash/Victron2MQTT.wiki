@@ -1,4 +1,9 @@
-The Victron devices can be remote controlled over the victron RX Port, the remote function can be set in the Victron App.
+The Victron devices can be remote controlled over the victron RX Port.
+
+the remote function can be set in the Victron App
+![grafik](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/94067c07-cb20-4f83-97b1-64defd38f3c0)
+![grafik](https://github.com/softwarecrash/Victron2MQTT/assets/44615614/c1abf6d2-41f5-42e0-9e1b-817b5971d9a7)
+
 
 Over WebUI just switch the state with the switch
 
