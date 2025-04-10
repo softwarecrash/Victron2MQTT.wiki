@@ -3,7 +3,7 @@
 
 
 
-**Daly2MQTT also supports the connection of DS18B20 temperature sensors.**
+**Victron2MQTT also supports the connection of DS18B20 temperature sensors*.**
 
 # Wiring
 
@@ -22,3 +22,5 @@ To ensure that the displayed sensor number one can also be assigned to cell numb
 - Once you have identified all the sensors in this way, you know the correct sequence
 
 If at some time one or more sensors are replaced with new ones, this process must be repeated completely.
+
+since V1.3.0
